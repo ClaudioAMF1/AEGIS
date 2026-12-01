@@ -80,7 +80,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
         with: { python-version: "3.13", enable-cache: true }
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: { name: aegis-agent, path: /tmp/agent }
       - run: chmod +x /tmp/agent/aegis-agent
       - run: uv sync --frozen
